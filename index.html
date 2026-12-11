@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <title>SURYA S — 3D Intro &amp; Resume Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Bangers&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css?v=35" />
+</head>
+<body>
+  <div class="fx-vignette" aria-hidden="true"></div>
+
+  <!-- 3D Perspective Root -->
+  <main id="perspective-stage" class="perspective-stage">
+    <div id="world-monolith" class="world-monolith">
+
+      <!-- ===============================================================
+           FRONT FACE: REAL-IMAGE 3D SPIDER-MAN LEAP & FRONT-UP INTRO
+           =============================================================== -->
+      <section id="intro-face" class="world-face world-face--front" aria-label="3D Visual Intro">
+        <div id="intro-parallax-rig" class="intro-parallax-rig">
+          <div class="comic-backdrop-layer" id="comic-backdrop-layer">
+            <img
+              src="assets/comic-bg.jpg"
+              alt="Comic Book Collage Backdrop"
+              class="comic-backdrop-img"
+            />
+            <div class="comic-backdrop-grade"></div>
+          </div>
+
+          <!-- Mid-Depth Giant Comic Title: SURYA (Spider-Web Styled Golden Letters + 3s Snake Wave) -->
+          <div id="bg-surya-layer" class="bg-surya-layer" aria-hidden="true">
+            <div class="surya-half surya-half--left">
+              <svg viewBox="0 0 640 420" class="bg-surya-half-svg" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                  <linearGradient id="suryaGoldFill" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fff8d6" />
+                    <stop offset="35%" stop-color="#fde047" />
+                    <stop offset="75%" stop-color="#f59e0b" />
+                    <stop offset="100%" stop-color="#b45309" />
+                  </linearGradient>
+                  <pattern id="spiderWebTileL" width="84" height="84" patternUnits="userSpaceOnUse">
+                    <g fill="none" stroke-linecap="round">
+                      <path d="M42 0V84 M0 42H84 M0 0L84 84 M84 0L0 84" stroke="rgba(18,8,2,0.58)" stroke-width="2.2" />
+                      <path d="M42 29Q47 37 51 33Q47 42 55 42Q47 47 51 51Q42 47 42 55Q37 47 33 51Q37 42 29 42Q37 37 33 33Q42 37 42 29Z" stroke="rgba(18,8,2,0.55)" stroke-width="1.9" />
+                      <path d="M42 16Q52 28 60 24Q52 42 68 42Q52 52 60 60Q42 52 42 68Q32 52 24 60Q32 42 16 42Q32 32 24 24Q42 32 42 16Z" stroke="rgba(18,8,2,0.55)" stroke-width="2" />
+                      <path d="M42 3Q58 20 70 14Q59 42 81 42Q59 58 70 70Q42 59 42 81Q26 59 14 70Q25 42 3 42Q25 26 14 14Q42 25 42 3Z" stroke="rgba(18,8,2,0.5)" stroke-width="2" />
+                      <path d="M42 0V84 M0 42H84 M0 0L84 84 M84 0L0 84" stroke="rgba(255,250,225,0.42)" stroke-width="0.85" />
+                      <path d="M42 16Q52 28 60 24Q52 42 68 42Q52 52 60 60Q42 52 42 68Q32 52 24 60Q32 42 16 42Q32 32 24 24Q42 32 42 16Z" stroke="rgba(255,250,225,0.38)" stroke-width="0.8" />
+                    </g>
+                  </pattern>
+                </defs>
+                <!-- Behind-Text Radial Spider Web Anchor -->
+                <g class="surya-web-bg" transform="translate(320, 265) rotate(-7) skewX(-8)">
+                  <g class="surya-web-shadow">
+                    <path d="M0 -310 L0 200 M-255 -55 L255 -55 M-180 -235 L180 125 M180 -235 L-180 125" />
+                    <path d="M0 -135 Q24 -113 57 -112 Q58 -79 80 -55 Q58 -31 57 2 Q24 3 0 25 Q-24 3 -57 2 Q-58 -31 -80 -55 Q-58 -79 -57 -112 Q-24 -113 0 -135 Z" />
+                    <path d="M0 -200 Q43 -159 103 -158 Q104 -98 145 -55 Q104 -12 103 48 Q43 49 0 90 Q-43 49 -103 48 Q-104 -12 -145 -55 Q-104 -98 -103 -158 Q-43 -159 0 -200 Z" />
+                    <path d="M0 -270 Q65 -210 152 -207 Q155 -120 215 -55 Q155 10 152 97 Q65 100 0 160 Q-65 100 -152 97 Q-155 10 -215 -55 Q-155 -120 -152 -207 Q-65 -210 0 -270 Z" />
+                  </g>
+                  <g class="surya-web-silk">
+                    <path d="M0 -310 L0 200 M-255 -55 L255 -55 M-180 -235 L180 125 M180 -235 L-180 125" />
+                    <path d="M0 -135 Q24 -113 57 -112 Q58 -79 80 -55 Q58 -31 57 2 Q24 3 0 25 Q-24 3 -57 2 Q-58 -31 -80 -55 Q-58 -79 -57 -112 Q-24 -113 0 -135 Z" />
+                    <path d="M0 -200 Q43 -159 103 -158 Q104 -98 145 -55 Q104 -12 103 48 Q43 49 0 90 Q-43 49 -103 48 Q-104 -12 -145 -55 Q-104 -98 -103 -158 Q-43 -159 0 -200 Z" />
+                    <path d="M0 -270 Q65 -210 152 -207 Q155 -120 215 -55 Q155 10 152 97 Q65 100 0 160 Q-65 100 -152 97 Q-155 10 -215 -55 Q-155 -120 -152 -207 Q-65 -210 0 -270 Z" />
+                  </g>
+                </g>
+                <g transform="translate(320, 265) rotate(-7) skewX(-8)">
+                  <g class="snake-letter snake-1">
+                    <text x="-112" y="14" text-anchor="middle" class="surya-comic-shadow">S</text>
+                    <text x="-120" y="0" text-anchor="middle" class="surya-comic-text surya-gold-letter letter-s">S</text>
+                    <text x="-120" y="0" text-anchor="middle" class="surya-web-overlay" fill="url(#spiderWebTileL)">S</text>
+                    <path d="M-175 -178 L-152 -238 M-175 -178 Q-155 -162 -132 -168" class="letter-web-silk" />
+                  </g>
+                  <g class="snake-letter snake-2">
+                    <text x="8" y="14" text-anchor="middle" class="surya-comic-shadow">U</text>
+                    <text x="0" y="0" text-anchor="middle" class="surya-comic-text surya-gold-letter letter-u">U</text>
+                    <text x="0" y="0" text-anchor="middle" class="surya-web-overlay" fill="url(#spiderWebTileL)">U</text>
+                    <path d="M-38 -162 Q0 -122 38 -162 M-26 -140 Q0 -112 26 -140" class="letter-web-silk" />
+                  </g>
+                  <g class="snake-letter snake-3">
+                    <text x="130" y="14" text-anchor="middle" class="surya-comic-shadow">R</text>
+                    <text x="122" y="0" text-anchor="middle" class="surya-comic-text surya-gold-letter letter-r">R</text>
+                    <text x="122" y="0" text-anchor="middle" class="surya-web-overlay" fill="url(#spiderWebTileL)">R</text>
+                    <path d="M168 -165 L205 -225 M148 -142 Q178 -148 192 -175" class="letter-web-silk" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+            <div class="surya-half surya-half--right">
+              <svg viewBox="0 0 640 420" class="bg-surya-half-svg" preserveAspectRatio="xMidYMid meet">
+                <defs>
+                  <linearGradient id="suryaGoldFillR" x1="0" y1="0" x2="0" y2="1">
+                    <stop offset="0%" stop-color="#fff8d6" />
+                    <stop offset="35%" stop-color="#fde047" />
+                    <stop offset="75%" stop-color="#f59e0b" />
+                    <stop offset="100%" stop-color="#b45309" />
+                  </linearGradient>
+                  <pattern id="spiderWebTileR" width="84" height="84" patternUnits="userSpaceOnUse">
+                    <g fill="none" stroke-linecap="round">
+                      <path d="M42 0V84 M0 42H84 M0 0L84 84 M84 0L0 84" stroke="rgba(18,8,2,0.58)" stroke-width="2.2" />
+                      <path d="M42 29Q47 37 51 33Q47 42 55 42Q47 47 51 51Q42 47 42 55Q37 47 33 51Q37 42 29 42Q37 37 33 33Q42 37 42 29Z" stroke="rgba(18,8,2,0.55)" stroke-width="1.9" />
+                      <path d="M42 16Q52 28 60 24Q52 42 68 42Q52 52 60 60Q42 52 42 68Q32 52 24 60Q32 42 16 42Q32 32 24 24Q42 32 42 16Z" stroke="rgba(18,8,2,0.55)" stroke-width="2" />
+                      <path d="M42 3Q58 20 70 14Q59 42 81 42Q59 58 70 70Q42 59 42 81Q26 59 14 70Q25 42 3 42Q25 26 14 14Q42 25 42 3Z" stroke="rgba(18,8,2,0.5)" stroke-width="2" />
+                      <path d="M42 0V84 M0 42H84 M0 0L84 84 M84 0L0 84" stroke="rgba(255,250,225,0.42)" stroke-width="0.85" />
+                      <path d="M42 16Q52 28 60 24Q52 42 68 42Q52 52 60 60Q42 52 42 68Q32 52 24 60Q32 42 16 42Q32 32 24 24Q42 32 42 16Z" stroke="rgba(255,250,225,0.38)" stroke-width="0.8" />
+                    </g>
+                  </pattern>
+                </defs>
+                <!-- Behind-Text Radial Spider Web Anchor -->
+                <g class="surya-web-bg" transform="translate(320, 255) rotate(6) skewX(-8)">
+                  <g class="surya-web-shadow">
+                    <path d="M0 -310 L0 200 M-255 -55 L255 -55 M-180 -235 L180 125 M180 -235 L-180 125" />
+                    <path d="M0 -135 Q24 -113 57 -112 Q58 -79 80 -55 Q58 -31 57 2 Q24 3 0 25 Q-24 3 -57 2 Q-58 -31 -80 -55 Q-58 -79 -57 -112 Q-24 -113 0 -135 Z" />
+                    <path d="M0 -200 Q43 -159 103 -158 Q104 -98 145 -55 Q104 -12 103 48 Q43 49 0 90 Q-43 49 -103 48 Q-104 -12 -145 -55 Q-104 -98 -103 -158 Q-43 -159 0 -200 Z" />
+                    <path d="M0 -270 Q65 -210 152 -207 Q155 -120 215 -55 Q155 10 152 97 Q65 100 0 160 Q-65 100 -152 97 Q-155 10 -215 -55 Q-155 -120 -152 -207 Q-65 -210 0 -270 Z" />
+                  </g>
+                  <g class="surya-web-silk">
+                    <path d="M0 -310 L0 200 M-255 -55 L255 -55 M-180 -235 L180 125 M180 -235 L-180 125" />
+                    <path d="M0 -135 Q24 -113 57 -112 Q58 -79 80 -55 Q58 -31 57 2 Q24 3 0 25 Q-24 3 -57 2 Q-58 -31 -80 -55 Q-58 -79 -57 -112 Q-24 -113 0 -135 Z" />
+                    <path d="M0 -200 Q43 -159 103 -158 Q104 -98 145 -55 Q104 -12 103 48 Q43 49 0 90 Q-43 49 -103 48 Q-104 -12 -145 -55 Q-104 -98 -103 -158 Q-43 -159 0 -200 Z" />
+                    <path d="M0 -270 Q65 -210 152 -207 Q155 -120 215 -55 Q155 10 152 97 Q65 100 0 160 Q-65 100 -152 97 Q-155 10 -215 -55 Q-155 -120 -152 -207 Q-65 -210 0 -270 Z" />
+                  </g>
+                </g>
+                <g transform="translate(320, 255) rotate(6) skewX(-8)">
+                  <g class="snake-letter snake-4">
+                    <text x="-54" y="14" text-anchor="middle" class="surya-comic-shadow">Y</text>
+                    <text x="-62" y="0" text-anchor="middle" class="surya-comic-text surya-gold-letter letter-y">Y</text>
+                    <text x="-62" y="0" text-anchor="middle" class="surya-web-overlay" fill="url(#spiderWebTileR)">Y</text>
+                    <path d="M-118 -165 Q-62 -115 -6 -165 M-100 -142 Q-62 -106 -24 -142" class="letter-web-silk" />
+                  </g>
+                  <g class="snake-letter snake-5">
+                    <text x="74" y="14" text-anchor="middle" class="surya-comic-shadow">A</text>
+                    <text x="66" y="0" text-anchor="middle" class="surya-comic-text surya-gold-letter letter-a">A</text>
+                    <text x="66" y="0" text-anchor="middle" class="surya-web-overlay" fill="url(#spiderWebTileR)">A</text>
+                    <path d="M128 8 L128 64" class="letter-web-silk" />
+                    <g transform="translate(128, 72)" class="hanging-web-spider">
+                      <ellipse cx="0" cy="0" rx="5.5" ry="7.5" />
+                      <circle cx="0" cy="-9" r="3.5" />
+                      <path d="M-4 -4 L-12 -10 M-5 0 L-14 0 M-4 4 L-12 10 M4 -4 L12 -10 M5 0 L14 0 M4 4 L12 10" />
+                    </g>
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </div>
+
+          <canvas id="intro-webgl" class="webgl-canvas"></canvas>
+
+          <div id="spiderman-real-stage" class="spiderman-real-stage" aria-hidden="true">
+            <div id="spiderman-rim-glow" class="spiderman-rim-glow"></div>
+            <img
+              id="spiderman-cutout"
+              src="assets/spiderman-cutout.png?v=33"
+              alt="Spider-Man 3D Foreground"
+              class="spiderman-cutout spiderman-cutout--hero"
+            />
+            <img
+              id="surya-hero-cutout"
+              src="assets/surya-cutout.png?v=35"
+              alt="Surya S Foreground Portrait"
+              class="spiderman-cutout surya-hero-cutout"
+            />
+          </div>
+        </div>
+
+        <header class="intro-topbar">
+          <div class="brand-pill">
+            <span class="pulse-dot"></span>
+            <span>SURYA S // PORTFOLIO</span>
+          </div>
+          <div class="intro-topbar-actions">
+            <button id="btn-theme-intro" class="hud-chip js-theme-toggle" type="button" title="Switch White / Dark Mode">
+              ☀ White Mode
+            </button>
+            <button id="btn-sfx" class="hud-chip" type="button" title="Toggle Subtle Audio">
+              Audio: <span id="sfx-state">ON</span>
+            </button>
+            <button id="btn-replay-jump" class="hud-chip" type="button" title="Replay 3D Leap">
+              Replay
+            </button>
+            <button id="btn-enter-portfolio" class="hud-chip hud-chip--primary" type="button">
+              View Resume →
+            </button>
+          </div>
+        </header>
+
+        <!-- Bottom-Left Native Multi-Language Welcome Stage (0% Spider-Man Overlap) -->
+        <aside id="intro-welcome-stage" class="intro-welcome-stage" aria-label="Multilingual Welcome"></aside>
+
+        <!-- One-by-One Smooth Flow HUD (Docked Outer Right, 0% Spider-Man Overlap) -->
+        <aside id="intro-onebyone-stage" class="intro-onebyone-stage" aria-label="Profile One-by-One Highlights"></aside>
+      </section>
+
+      <!-- ===============================================================
+           BACK FACE: SCROLL-BASED SIMPLE TEXT RESUME (IMAGE-BASED BACKDROP)
+           =============================================================== -->
+      <section id="portfolio-face" class="world-face world-face--back" aria-label="Resume Details">
+        <!-- Image-Based Comic Backdrop Matching Intro (with SURYA comic title) -->
+        <div id="back-image-backdrop" class="back-image-backdrop" aria-hidden="true">
+          <img
+            src="assets/comic-bg.jpg"
+            alt=""
+            class="back-comic-img"
+          />
+          <svg viewBox="0 0 1400 460" class="back-surya-svg" preserveAspectRatio="xMidYMid meet">
+            <defs>
+              <pattern id="backSpiderWebTile" width="84" height="84" patternUnits="userSpaceOnUse">
+                <g fill="none" stroke-linecap="round">
+                  <path d="M42 0V84 M0 42H84 M0 0L84 84 M84 0L0 84" stroke="rgba(18,8,2,0.56)" stroke-width="2" />
+                  <path d="M42 16Q52 28 60 24Q52 42 68 42Q52 52 60 60Q42 52 42 68Q32 52 24 60Q32 42 16 42Q32 32 24 24Q42 32 42 16Z" stroke="rgba(18,8,2,0.52)" stroke-width="1.9" />
+                  <path d="M42 0V84 M0 42H84 M0 0L84 84 M84 0L0 84" stroke="rgba(255,250,225,0.36)" stroke-width="0.8" />
+                </g>
+              </pattern>
+            </defs>
+            <g transform="translate(330, 265) rotate(-7) skewX(-8)">
+              <text x="8" y="14" text-anchor="middle" class="surya-comic-shadow">SUR</text>
+              <text x="0" y="0" text-anchor="middle" class="surya-comic-text" fill="#fbbf24">SUR</text>
+              <text x="0" y="0" text-anchor="middle" class="surya-web-overlay" fill="url(#backSpiderWebTile)">SUR</text>
+            </g>
+            <g transform="translate(1080, 255) rotate(6) skewX(-8)">
+              <text x="8" y="14" text-anchor="middle" class="surya-comic-shadow">YA</text>
+              <text x="0" y="0" text-anchor="middle" class="surya-comic-text" fill="#fbbf24">YA</text>
+              <text x="0" y="0" text-anchor="middle" class="surya-web-overlay" fill="url(#backSpiderWebTile)">YA</text>
+            </g>
+          </svg>
+          <img
+            src="assets/spiderman-cutout.png"
+            alt=""
+            class="back-spidey-subtle"
+          />
+          <div class="back-comic-scrim"></div>
+        </div>
+
+        <!-- Subtle 3D Ambient Motes -->
+        <canvas id="portfolio-webgl" class="webgl-canvas"></canvas>
+
+        <!-- Top Page Navigation Header -->
+        <header class="port-header">
+          <div class="port-brand">
+            <span id="nav-name" class="brand-name">SURYA S</span>
+            <span class="brand-badge">Portfolio</span>
+          </div>
+
+          <nav class="port-nav" aria-label="Portfolio Pages">
+            <button class="nav-link is-active" data-goto-page="0" type="button">Overview</button>
+            <button class="nav-link" data-goto-page="1" type="button">Interests</button>
+            <button class="nav-link" data-goto-page="2" type="button">Education</button>
+            <button class="nav-link" data-goto-page="3" type="button">Skills</button>
+            <button class="nav-link" data-goto-page="4" type="button">Projects</button>
+            <button class="nav-link" data-goto-page="5" type="button">Experience</button>
+            <button class="nav-link" data-goto-page="6" type="button">Credentials</button>
+            <button class="nav-link" data-goto-page="7" type="button">Contact</button>
+          </nav>
+
+          <div class="port-header-actions">
+            <button id="btn-theme-port" class="btn-flip-back js-theme-toggle" type="button" title="Switch White / Dark Mode">
+              ☀ White Mode
+            </button>
+            <button id="btn-flip-front" class="btn-flip-back" type="button">
+              ↺ 3D Intro
+            </button>
+          </div>
+          <div class="scroll-progress-track" aria-hidden="true">
+            <div id="scroll-progress-fill" class="scroll-progress-fill"></div>
+          </div>
+        </header>
+
+        <!-- Right-Edge Page Step Dots -->
+        <aside id="step-rail" class="step-rail" aria-label="Page Indicators">
+          <button class="step-rail-dot is-active" data-goto-page="0" type="button" title="Page 01: Overview"><span>01</span></button>
+          <button class="step-rail-dot" data-goto-page="1" type="button" title="Page 02: Interests"><span>02</span></button>
+          <button class="step-rail-dot" data-goto-page="2" type="button" title="Page 03: Education"><span>03</span></button>
+          <button class="step-rail-dot" data-goto-page="3" type="button" title="Page 04: Skills"><span>04</span></button>
+          <button class="step-rail-dot" data-goto-page="4" type="button" title="Page 05: Projects"><span>05</span></button>
+          <button class="step-rail-dot" data-goto-page="5" type="button" title="Page 06: Internship"><span>06</span></button>
+          <button class="step-rail-dot" data-goto-page="6" type="button" title="Page 07: Credentials"><span>07</span></button>
+          <button class="step-rail-dot" data-goto-page="7" type="button" title="Page 08: Contact"><span>08</span></button>
+        </aside>
+
+        <!-- Dedicated Full-Screen Multi-Page Stage (Each Page Has Its Own Unique UI & Theme) -->
+        <div id="pages-stage" class="pages-stage">
+
+          <!-- PAGE 01: ASYMMETRIC STUDIO HERO (OVER SPIDER-MAN COMIC BACKDROP) -->
+          <section id="sec-objective" class="page-view page-theme-hero is-active" data-page="0" data-popup-idx="0">
+            <div class="page-inner">
+              <div class="studio-hero-grid">
+                <div class="studio-hero-left">
+                  <div class="studio-status-pill">
+                    <span class="status-dot-live"></span>
+                    <span>SOFTWARE ENGINEER • FULL-STACK DEVELOPER</span>
+                  </div>
+                  <div class="studio-identity-row">
+                    <img src="assets/surya-profile-hq.png?v=35" alt="Surya S Portrait" class="studio-avatar" />
+                    <div>
+                      <h1 id="res-name" class="studio-display-name">SURYA S</h1>
+                      <p id="res-role" class="studio-role">Aspiring Software &amp; Full-Stack Web Developer</p>
+                      <p id="res-location" class="studio-loc">Pollachi, Tamil Nadu • MCET (Anna University)</p>
+                    </div>
+                  </div>
+                  <div class="studio-cta-row">
+                    <button class="btn-pro btn-pro--primary" data-goto-page="7" type="button">Get in Touch →</button>
+                    <a id="res-linkedin" href="#" target="_blank" rel="noopener" class="studio-link-btn">LinkedIn ↗</a>
+                    <a id="res-github" href="#" target="_blank" rel="noopener" class="studio-link-btn">GitHub ↗</a>
+                  </div>
+                </div>
+
+                <div class="studio-dossier-card">
+                  <div class="panel-top-row">
+                    <span class="eyebrow-tag">01 // Career Objective</span>
+                    <button class="popup-trigger-btn" type="button" data-popup-btn="0">Expand ⤢</button>
+                  </div>
+                  <blockquote class="clean-quote">
+                    <p id="res-objective" class="objective-lead"></p>
+                  </blockquote>
+                  <div class="hero-highlights-row">
+                    <div class="hl-item"><strong>11+ Mos Exp.</strong><span>5-Mo Intern + Full-Time</span></div>
+                    <div class="hl-item"><strong>Python • React • Node</strong><span>JS • Java • MySQL</span></div>
+                    <div class="hl-item"><strong>Sevoniq</strong><span>Caldim Engineering</span></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PAGE 02: WARM IVORY MAGAZINE SPREAD (AREAS OF INTEREST) -->
+          <section id="sec-interests" class="page-view page-theme-ivory" data-page="1" data-popup-idx="1">
+            <div class="page-inner">
+              <div class="section-header-clean section-header-clean--dark">
+                <div>
+                  <span class="eyebrow-tag eyebrow-tag--dark">Page 02 // Focus Areas</span>
+                  <h2 class="clean-sec-title clean-sec-title--dark">Areas of Interest</h2>
+                </div>
+                <button class="popup-trigger-btn popup-trigger-btn--dark" type="button" data-popup-btn="1">Expand ⤢</button>
+              </div>
+              <div id="res-interests" class="editorial-pillars"></div>
+            </div>
+          </section>
+
+          <!-- PAGE 03: CONNECTED HORIZONTAL MILESTONE RAIL (EDUCATION) -->
+          <section id="sec-education" class="page-view page-theme-blueprint" data-page="2" data-popup-idx="2">
+            <div class="page-inner">
+              <div class="section-header-clean">
+                <div>
+                  <span class="eyebrow-tag">Scroll 03 // Academic Progression</span>
+                  <h2 class="clean-sec-title">Education Journey</h2>
+                </div>
+                <button class="popup-trigger-btn" type="button" data-popup-btn="2">Expand ⤢</button>
+              </div>
+              <div class="edu-rail-wrap">
+                <div class="edu-rail-line" aria-hidden="true"></div>
+                <div id="res-education" class="edu-rail-grid"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PAGE 04: CIRCULAR RADIAL RINGS + MANIFESTO (SKILLS) -->
+          <section id="sec-skills" class="page-view page-theme-studio" data-page="3" data-popup-idx="3">
+            <div class="page-inner">
+              <div class="section-header-clean">
+                <div>
+                  <span class="eyebrow-tag">Scroll 04 // Capability Matrix</span>
+                  <h2 class="clean-sec-title">Technical &amp; Soft Skills</h2>
+                </div>
+                <button class="popup-trigger-btn" type="button" data-popup-btn="3">Expand ⤢</button>
+              </div>
+              <div class="skills-unique-layout">
+                <div class="radial-skills-panel">
+                  <h3 class="sub-panel-title">Technical Stack</h3>
+                  <div id="res-tech-skills" class="radial-skills-grid"></div>
+                </div>
+                <div class="manifesto-soft-panel">
+                  <h3 class="sub-panel-title">Core Strengths</h3>
+                  <div id="res-soft-skills" class="soft-cards-stack"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PAGE 05: ASYMMETRIC NUMBERED-SPINE PROJECT CARDS (PROJECTS) -->
+          <section id="sec-projects" class="page-view page-theme-stone" data-page="4" data-popup-idx="4">
+            <div class="page-inner">
+              <div class="section-header-clean section-header-clean--dark">
+                <div>
+                  <span class="eyebrow-tag eyebrow-tag--dark">Scroll 05 // Engineering Showcase</span>
+                  <h2 class="clean-sec-title clean-sec-title--dark">Featured Projects</h2>
+                </div>
+                <button class="popup-trigger-btn popup-trigger-btn--dark" type="button" data-popup-btn="4">Expand ⤢</button>
+              </div>
+              <div id="res-projects" class="spine-projects-stack"></div>
+            </div>
+          </section>
+
+          <!-- PAGE 06: CAREER PROGRESSION & INTERNSHIP IMPACT (CALDIM ENGINEERING) -->
+          <section id="sec-internship" class="page-view page-theme-crimson" data-page="5" data-popup-idx="5">
+            <div class="page-inner">
+              <div class="section-header-clean">
+                <div>
+                  <span class="eyebrow-tag">Scroll 06 // Career &amp; Industry Impact</span>
+                  <h2 class="clean-sec-title">Caldim Engineering Experience</h2>
+                </div>
+                <button class="popup-trigger-btn" type="button" data-popup-btn="5">Expand ⤢</button>
+              </div>
+              <div class="intern-spotlight">
+                <div class="intern-stat-pillar">
+                  <div class="intern-ring-wrap">
+                    <svg viewBox="0 0 120 120" class="intern-ring-svg" aria-hidden="true">
+                      <circle cx="60" cy="60" r="50" class="ring-track"></circle>
+                      <circle cx="60" cy="60" r="50" class="ring-arc"></circle>
+                    </svg>
+                    <div class="stat-hero-num">30%</div>
+                  </div>
+                  <div class="stat-hero-label">Faster Bug Resolution</div>
+                  <p class="stat-hero-sub">5-Month Internship → Full-Time Full-Stack Developer (June 1, 2026)</p>
+                </div>
+                <div id="res-experience-list" class="exp-timeline-stack"></div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PAGE 07: GOLD CERTIFICATE PLAQUES + EVENT TICKETS (CREDENTIALS) -->
+          <section id="sec-achievements" class="page-view page-theme-emerald" data-page="6" data-popup-idx="6">
+            <div class="page-inner">
+              <div class="section-header-clean">
+                <div>
+                  <span class="eyebrow-tag">Scroll 07 // Honors &amp; Events</span>
+                  <h2 class="clean-sec-title">Certifications &amp; Extracurriculars</h2>
+                </div>
+                <button class="popup-trigger-btn" type="button" data-popup-btn="6">Expand ⤢</button>
+              </div>
+              <div class="honors-shelf-layout">
+                <div>
+                  <h3 class="sub-panel-title honors-sub-gold">Verified Certifications</h3>
+                  <div id="res-certifications" class="plaques-row"></div>
+                </div>
+                <div>
+                  <h3 class="sub-panel-title honors-sub-mint">Campus &amp; Leadership Tickets</h3>
+                  <div id="res-activities" class="tickets-row"></div>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- PAGE 08: SNOW-WHITE EXECUTIVE CONTACT PAGE -->
+          <section id="sec-contact" class="page-view page-theme-snow" data-page="7">
+            <div class="page-inner">
+              <div class="light-contact-sheet">
+                <div class="contact-sheet-left">
+                  <span class="eyebrow-tag eyebrow-tag--dark">Page 08 // Get in Touch</span>
+                  <h2 class="contact-sheet-title">Let's Connect</h2>
+                  <p class="contact-sheet-desc">
+                    Send a message directly via this form. Responses are persisted on the running backend server.
+                  </p>
+                  <div class="contact-sheet-status">
+                    <span class="status-dot-green"></span>
+                    <span id="backend-status">Backend Ready</span>
+                  </div>
+                  <button id="btn-copy-email" type="button" class="light-btn light-btn--outline">Copy Contact Info</button>
+                </div>
+
+                <form id="contact-form" class="light-contact-form">
+                  <div class="form-row-2">
+                    <label class="light-field">
+                      <span>Your Name</span>
+                      <input type="text" id="form-name" required placeholder="Enter your name" />
+                    </label>
+                    <label class="light-field">
+                      <span>Email Address</span>
+                      <input type="email" id="form-email" required placeholder="you@company.com" />
+                    </label>
+                  </div>
+                  <label class="light-field">
+                    <span>Message</span>
+                    <textarea id="form-message" rows="3" required placeholder="Share role details or project inquiry..."></textarea>
+                  </label>
+                  <button type="submit" class="btn-pro btn-pro--primary">Send Message →</button>
+                  <p id="form-feedback" class="light-form-feedback" role="status"></p>
+                </form>
+              </div>
+            </div>
+          </section>
+
+        </div>
+
+        <!-- Left-Side One-by-One Multi-Style 3D Side-Angle Pop-Up (Cycles Img 1 -> 2 -> 3) -->
+        <div id="left-side-popup" class="left-side-popup" aria-label="Category Multi-Style Pop-Up">
+          <button id="left-side-popup-btn" class="left-side-popup-btn" type="button" data-slot="0" title="View Section Details">
+            <img id="left-side-popup-img" src="assets/avatar-01.png?v=35" alt="Category Character" />
+          </button>
+        </div>
+
+        <!-- Floating Minimalist Pill Switcher (replaces heavy bottom footer) -->
+        <div class="floating-page-pill">
+          <button id="btn-prev-page" class="pill-arrow-btn" type="button" aria-label="Previous Section">↑</button>
+          <span id="page-status-label" class="page-status-label">01 / 08 • Overview</span>
+          <button id="btn-next-page" class="pill-arrow-btn pill-arrow-btn--accent" type="button" aria-label="Next Section">↓</button>
+        </div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Smooth 3D Pop-Up View Modal for Resume Details -->
+  <div id="detail-popup-modal" class="detail-popup-modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div id="popup-backdrop" class="popup-backdrop"></div>
+    <div class="popup-card-3d">
+      <div class="popup-topbar">
+        <span id="popup-kicker" class="popup-kicker">SURYA S // RESUME DETAIL</span>
+        <button id="popup-close" class="popup-close" type="button" aria-label="Close Pop-Up">✕</button>
+      </div>
+      <h2 id="popup-title" class="popup-title">Section</h2>
+      <div id="popup-body" class="popup-body"></div>
+      <div class="popup-footer">
+        <button id="popup-prev" class="btn-pro btn-pro--ghost" type="button">← Previous</button>
+        <span id="popup-counter" class="popup-counter">1 / 8</span>
+        <button id="popup-next" class="btn-pro btn-pro--primary" type="button">Next →</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="vendor/three.min.js"></script>
+  <script src="portfolio-data.js?v=35"></script>
+  <script src="spiderman-3d.js?v=35"></script>
+  <script src="app.js?v=35"></script>
+</body>
+</html>

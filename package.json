@@ -1,0 +1,9 @@
+{
+  "name": "surya-3d-spiderverse-portfolio",
+  "version": "1.0.0",
+  "description": "Image-based Spider-Man 3D virtual intro and interactive 3D portfolio with Node.js backend.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
