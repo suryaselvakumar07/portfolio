@@ -161,8 +161,9 @@ body {
   inset: 0;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  padding: 0 min(4vw, 56px);
+  justify-content: center;
+  gap: clamp(20px, 3.8vw, 52px);
+  padding: 0 min(2vw, 28px);
   transform: translateZ(-110px);
   transform-style: preserve-3d;
   perspective: 1400px;
@@ -187,10 +188,14 @@ body {
   transform: translate3d(340px, -20px, 320px) rotateY(-34deg) scale(1.36);
 }
 
-.bg-surya-layer.is-revealed .surya-half--left,
+.bg-surya-layer.is-revealed .surya-half--left {
+  opacity: 1;
+  transform: translate3d(calc(var(--surya-hug, 0) * 18px), 8px, 0) rotateY(0deg) scale(1);
+}
+
 .bg-surya-layer.is-revealed .surya-half--right {
   opacity: 1;
-  transform: translate3d(0, 0, 0) rotateY(0deg) scale(1);
+  transform: translate3d(calc(-40px - var(--surya-hug, 0) * 20px), 8px, 0) rotateY(0deg) scale(1);
 }
 
 .bg-surya-half-svg {

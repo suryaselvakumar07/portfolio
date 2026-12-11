@@ -276,8 +276,8 @@
 
   const REAL_HUMAN_SCENES = [
     {
-      photo: 'assets/avatar-01.png?v=35',
-      photos: ['assets/avatar-01.png?v=35', 'assets/avatar-01-2.png?v=35', 'assets/avatar-01-3.png?v=35'],
+      photo: 'assets/avatar-01.png?v=37',
+      photos: ['assets/avatar-01.png?v=37', 'assets/avatar-01-2.png?v=37', 'assets/avatar-01-3.png?v=37'],
       crop: 'center bottom',
       badge: '💻',
       accent: '#8b5cf6',
@@ -289,8 +289,8 @@
       ]
     },
     {
-      photo: 'assets/avatar-02.png?v=35',
-      photos: ['assets/avatar-02.png?v=35', 'assets/avatar-02-2.png?v=35', 'assets/avatar-02-3.png?v=35'],
+      photo: 'assets/avatar-02.png?v=37',
+      photos: ['assets/avatar-02.png?v=37', 'assets/avatar-02-2.png?v=37', 'assets/avatar-02-3.png?v=37'],
       crop: 'center bottom',
       badge: '🌐',
       accent: '#f59e0b',
@@ -302,8 +302,8 @@
       ]
     },
     {
-      photo: 'assets/avatar-03.png?v=35',
-      photos: ['assets/avatar-03.png?v=35', 'assets/avatar-03-2.png?v=35', 'assets/avatar-03-3.png?v=35'],
+      photo: 'assets/avatar-03.png?v=37',
+      photos: ['assets/avatar-03.png?v=37', 'assets/avatar-03-2.png?v=37', 'assets/avatar-03-3.png?v=37'],
       crop: 'center bottom',
       badge: '🎓',
       accent: '#38bdf8',
@@ -315,8 +315,8 @@
       ]
     },
     {
-      photo: 'assets/avatar-04.png?v=35',
-      photos: ['assets/avatar-04.png?v=35', 'assets/avatar-04-2.png?v=35', 'assets/avatar-04-3.png?v=35'],
+      photo: 'assets/avatar-04.png?v=37',
+      photos: ['assets/avatar-04.png?v=37', 'assets/avatar-04-2.png?v=37', 'assets/avatar-04-3.png?v=37'],
       crop: 'center bottom',
       badge: '⚡',
       accent: '#2dd4bf',
@@ -328,8 +328,8 @@
       ]
     },
     {
-      photo: 'assets/avatar-05.png?v=35',
-      photos: ['assets/avatar-05.png?v=35', 'assets/avatar-05-2.png?v=35', 'assets/avatar-05-3.png?v=35'],
+      photo: 'assets/avatar-05.png?v=37',
+      photos: ['assets/avatar-05.png?v=37', 'assets/avatar-05-2.png?v=37', 'assets/avatar-05-3.png?v=37'],
       crop: 'center bottom',
       badge: '🚀',
       accent: '#a78bfa',
@@ -341,8 +341,8 @@
       ]
     },
     {
-      photo: 'assets/avatar-06.png?v=35',
-      photos: ['assets/avatar-06.png?v=35', 'assets/avatar-06-2.png?v=35', 'assets/avatar-06-3.png?v=35'],
+      photo: 'assets/avatar-06.png?v=37',
+      photos: ['assets/avatar-06.png?v=37', 'assets/avatar-06-2.png?v=37', 'assets/avatar-06-3.png?v=37'],
       crop: 'center bottom',
       badge: '💼',
       accent: '#e11d48',
@@ -354,8 +354,8 @@
       ]
     },
     {
-      photo: 'assets/avatar-07.png?v=35',
-      photos: ['assets/avatar-07.png?v=35', 'assets/avatar-07-2.png?v=35', 'assets/avatar-07-3.png?v=35'],
+      photo: 'assets/avatar-07.png?v=37',
+      photos: ['assets/avatar-07.png?v=37', 'assets/avatar-07-2.png?v=37', 'assets/avatar-07-3.png?v=37'],
       crop: 'center bottom',
       badge: '★',
       accent: '#fbbf24',
@@ -367,8 +367,8 @@
       ]
     },
     {
-      photo: 'assets/avatar-08.png?v=35',
-      photos: ['assets/avatar-08.png?v=35', 'assets/avatar-08-2.png?v=35', 'assets/avatar-08-3.png?v=35'],
+      photo: 'assets/avatar-08.png?v=37',
+      photos: ['assets/avatar-08.png?v=37', 'assets/avatar-08-2.png?v=37', 'assets/avatar-08-3.png?v=37'],
       crop: 'center bottom',
       badge: '✉',
       accent: '#0284c7',
@@ -629,6 +629,9 @@
     if (rimGlow) {
       rimGlow.style.transform = `translate(-50%, -50%) translateZ(20px) scale(${(1 + morphFlash * 0.34).toFixed(3)})`;
     }
+    if (bgSuryaLayer) {
+      bgSuryaLayer.style.setProperty('--surya-hug', morphE.toFixed(3));
+    }
 
     // Crisp, fast 0.72s Spider-Man 3D jump -> holds -> smooth 3D dimensional handoff out
     const swingX = Math.sin(rawT * Math.PI) * -36;
@@ -821,6 +824,7 @@
     }
     if (bgSuryaLayer) {
       bgSuryaLayer.classList.remove('is-revealed');
+      bgSuryaLayer.style.setProperty('--surya-hug', '0');
       void bgSuryaLayer.offsetWidth;
     }
     introFace.classList.remove('is-jumping');
